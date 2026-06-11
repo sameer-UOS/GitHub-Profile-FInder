@@ -41,6 +41,6 @@ async function getProfile(username) {
         document.getElementById("view-profile").innerHTML = `<img src="${data.avatar_url}" /> <h2>${data.name}</h2>  <p>${data.bio}</p>  <p>Repos:${data.public_repos}</p>  <p>Followers:${data.followers}</p> <p>Following:${data.following}</p> <p><a href="${data.html_url}" target = "_blank">View Profile</a></p>`
 
     }catch(error){
-        document.getElementById("view-profile").innerText = "Internet Error"
+        document.getElementById("view-profile").innerHTML = "Internet Error"
     }
 }
